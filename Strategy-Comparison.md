@@ -16,6 +16,6 @@ If the first or last chars of the Pass- and Do-Not-Pass-wordlist have no overlap
 `[az_].*` for example then brings only the words which start with a, z or underscore.
 
 ### Exclusion of characters
-If there are characters that only exist in the Do-Not-Pass-List and do not exist in the Pass-List, we can just build a placeholder for one character exluding those and multiplying it with + or *.
+If there are characters that only exist in the Do-Not-Pass-List and do not exist in the Pass-List, we can just build a placeholder for one character exluding those and multiplying it with `+` or `*`.
 For example:
 `[^uA9]*` would exclude any words that have a u-, A- or 9-character in them, because the regex describes words of any number of Chars(defined in `[]`) that are not `^` u, A or 9.
